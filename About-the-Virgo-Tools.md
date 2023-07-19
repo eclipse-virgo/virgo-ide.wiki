@@ -56,7 +56,7 @@ sites during install to find required software</b>
 
 # Notes
 
-Due to the change in release frequency of the Eclipse IDE, the Virgo Tools cannot support all versions of Eclipse. At present the intention is to provide a build/release of Virgo Tools that is compatible with the latest Eclipse simultaneous release within few weeks from the Eclipse release date. The Virgo Tools may of course continue to work on older versions of Eclipse but this is not guaranteed.
+Due to the change in release frequency of the Eclipse IDE, the latest version of the Virgo Tools cannot support all versions of Eclipse. At present the intention is to provide a build/release of Virgo Tools that is built against and compatible with the latest version of Eclipse simultaneous release within few weeks from the Eclipse release date. Newer versions of Virgo Tools may work on older versions of Eclipse but this is not guaranteed.
 
 ## Server Versions
 
