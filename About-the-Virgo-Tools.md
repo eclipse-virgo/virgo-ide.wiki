@@ -8,7 +8,7 @@ The Virgo Tools/IDE consists in a set of Eclipse plug-ins that allow a seamless 
   - Par projects
   - Plan Projects
   - Web Bundles
-  - Deployment to a Virgo Server in the server view.
+  - Deployment to a Virgo Server in the server view (that is, deploying artefacts, starting and stopping Virgo Server from within Eclipse)
 
 Note: support for Eclipse PDE was introduced in version 1.5 of the Virgo Tools which now allow developing OSGi bundles using PDE as long as the Java project in Eclipse is created using the the dedicated _PDE Bundle Project_ wizard provided by Virgo Tools. 
 Please refer to the official documentation (available as online help within Eclipse once Virgo Tools are installed) for further details.
