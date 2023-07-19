@@ -92,14 +92,6 @@ perspective also provides several views into the Virgo Repository, Virgo
 Properties and Virgo Logs. See the Virgo Tooling Guide for more
 information.
 
-  - **I want to install Virgo Tools. Should I install all of this neat
-    looking stuff under Virgo Add-ons?**
-
-We really don't recommend doing so (see
-[\#Install_Virgo](#Install_Virgo "wikilink")). Select only Virgo
-Tooling and Eclipse will take care of installing anything the tooling
-relies on.
-
   - **Can I use the Virgo Tools with traditional PDE/Equinox Bundles?**
 
 Yes, starting from 1.5+ Virgo Tools natively support PDE. Please refer
