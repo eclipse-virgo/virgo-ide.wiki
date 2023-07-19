@@ -1,5 +1,3 @@
-# FAQ
-
   - **How do I turn on (or turn off) automatic Manifest generation?
     (Bundlor)**
 
