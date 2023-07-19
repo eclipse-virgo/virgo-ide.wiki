@@ -54,7 +54,7 @@ sites during install to find required software</b>
   - <http://download.eclipse.org/virgo/release/updatesite/3.7.2.RELEASE/>
   - <http://download.eclipse.org/tools/orbit/R-builds/R20170516192513/repository/>
 
-# Notes
+## Notes
 
 Due to the change in release frequency of the Eclipse IDE, the latest version of the Virgo Tools cannot support all versions of Eclipse. At present the intention is to provide a build/release of Virgo Tools that is built against and compatible with the latest version of Eclipse simultaneous release within few weeks from the Eclipse release date. Newer versions of Virgo Tools may work on older versions of Eclipse but this is not guaranteed.
 
