@@ -42,7 +42,7 @@ To install any of those versions open Eclipse and
 Tools. This is a composite site, and the other features are <i>not</i>
 designed to work within the Eclipse IDE.</span>
 
-![VirgoInstall.png](VirgoInstall.png "VirgoInstall.png")
+![VirgoInstall](https://github.com/eclipse-virgo/virgo-ide/assets/1883946/4d70fa43-ef6c-447f-8a4f-9d76084c7f06)
 
 Note that in order to install Virgo Tools on versions of Eclipse
 <b>older than Eclipse SimRel 2019-6</b> in addition to the above update
