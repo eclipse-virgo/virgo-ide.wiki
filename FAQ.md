@@ -32,7 +32,7 @@ MANIFEST.MF" setting and re-run the Manifest generation. If your
 Manifest is not being properly generated under either setting, please
 file a bug.
 
-[image:virgo-manifest-generation.png](image:virgo-manifest-generation.png "wikilink")
+![Virgo-manifest-generation](https://github.com/eclipse-virgo/virgo-ide/assets/1883946/304aa276-9a4c-4a11-bd66-284ba6dbe82f)
 
   - **My Virgo project is validating its dependencies against the wrong
     Virgo runtime\! How do I manage server runtimes for my Virgo
@@ -45,7 +45,7 @@ your bundle dependencies are validated against, right-click on the
 project, select Properties and select the Targeted Runtimes category.
 From this dialog you can give priority to a particular Virgo runtime.
 
-[image:virgo-targeted-runtimes.png](image:virgo-targeted-runtimes.png "wikilink")
+![Virgo-targeted-runtimes](https://github.com/eclipse-virgo/virgo-ide/assets/1883946/ac79ba17-1463-44c6-98b2-7fc7fc422c0c)
 
   - **How do I deploy a Plan with the Virgo tools?**
 
