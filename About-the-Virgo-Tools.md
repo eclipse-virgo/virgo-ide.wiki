@@ -23,7 +23,7 @@ If you're not installing into an existing Eclipse, you'll need one. Due to the V
 
 #### Eclipse 2023-03 or higher
 
-There is no official release yet, but you can download a snapshot build of Virgo Tools 1.6.0 from our Jenkins CI server [here](https://ci.eclipse.org/virgo/job/VirgoTools/) which works perfectly in _Eclipse 2023-03_ and _Eclipse 2023-06_.
+There is no official release yet, but you can download a snapshot build of Virgo Tools 1.6.0 from our Jenkins CI server [here](https://ci.eclipse.org/virgo/job/VirgoTools/) which works perfectly in _Eclipse 2023-*_ .
 
 Please note that the package from Jenkins is an archived P2 site, so after downloading the zip file in order to install you will have to _Help -> Install New Software... -> Add -> Archive_ and point to the downloaded file.
 
