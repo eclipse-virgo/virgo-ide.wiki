@@ -17,16 +17,19 @@ Please refer to the official documentation (available as online help within Ecli
 
 ## Install Eclipse
 
-If you're not installing into an existing Eclipse, you'll need one. Due to the Virgo Tools dependency toward Eclipse PDE, it's recommended that when downloading Eclipse, you avoid the installer and rather go to _Download Packages_ and choose either _Eclipse IDE for Eclipse Committers_ or _Eclipse IDE for Enterprise Java and Web Developers_ .
+If you're not installing into an existing Eclipse, you'll need one. Due to the Virgo Tools dependency toward Eclipse PDE, it's recommended that when downloading Eclipse, you avoid the installer and rather go to _Download Packages_ and choose either _Eclipse IDE for Eclipse Committers_ or _Eclipse IDE for Enterprise Java and Web Developers_ (the latter being recommended).
 
 ### Install Virgo Tools
 
-#### Eclipse 2023-03 or higher
+#### Eclipse 2024-09
 
-There is no official release yet, but you can download a snapshot build of Virgo Tools 1.6.0 from our Jenkins CI server [here](https://ci.eclipse.org/virgo/job/VirgoTools/) which works perfectly in _Eclipse 2023-*_ .
+There is no official release yet, but you can download a snapshot build of Virgo Tools 1.6.0 from our Jenkins CI server [here](https://ci.eclipse.org/virgo/job/VirgoTools/) which works perfectly in _Eclipse 2024-*_ .
 
 Please note that the package from Jenkins is an archived P2 site, so after downloading the zip file in order to install you will have to _Help -> Install New Software... -> Add -> Archive_ and point to the downloaded file.
 
+#### Other recent versions of Eclipse 
+
+This repository contains a branch for many of the Eclipse 202*-** releases. Your best bet is to clone the repo, switch to branch, and from the root folder use maven to build (e.g.: mvn clean package). You will find the archived site for installation in org.eclipse.virgo.ide.site/target folder.
 
 #### Older versions of Eclipse 
 
