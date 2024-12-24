@@ -21,9 +21,9 @@ If you're not installing into an existing Eclipse, you'll need one. Due to the V
 
 ### Install Virgo Tools
 
-#### Eclipse 2024-09
+#### Eclipse 2024-12
 
-There is no official release yet, but you can download a snapshot build of Virgo Tools 1.6.0 from our Jenkins CI server [here](https://ci.eclipse.org/virgo/job/VirgoTools/) which works perfectly in _Eclipse 2024-*_ .
+There is no official release yet, but you can download a snapshot build of Virgo Tools 1.6.0 from our Jenkins CI server [here](https://ci.eclipse.org/virgo/job/VirgoTools/) which works perfectly in _Eclipse 2024-12_ .
 
 Please note that the package from Jenkins is an archived P2 site, so after downloading the zip file in order to install you will have to _Help -> Install New Software... -> Add -> Archive_ and point to the downloaded file.
 
