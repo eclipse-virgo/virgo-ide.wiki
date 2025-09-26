@@ -26,6 +26,7 @@ If you're not installing into an existing Eclipse, you'll need one. Due to the V
 There is no official release yet, but you can download a snapshot build of Virgo Tools 1.6.0 from our Jenkins CI server [here](https://ci.eclipse.org/virgo/job/VirgoTools/) which works perfectly in _Eclipse 2025-09_ .
 
 In the Jenkins dashboard, in the left sidebar you will find pinned builds with archived update sites for different versions of Eclipse 
+
 <img width="317" height="386" alt="image" src="https://github.com/user-attachments/assets/bc401d13-9d04-42d7-9e3e-5053f2926f0d" />
 
 Please note that the package from Jenkins is an archived P2 update site, so after downloading the zip file in order to install you will have to _Help -> Install New Software... -> Add -> Archive_ and point to the downloaded file.
