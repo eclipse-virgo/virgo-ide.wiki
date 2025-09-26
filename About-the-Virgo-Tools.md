@@ -27,7 +27,9 @@ There is no official release yet, but you can download a snapshot build of Virgo
 
 In the Jenkins dashboard, in the left sidebar you will find pinned builds with archived update sites for different versions of Eclipse 
 
-<img width="317" height="386" alt="image" src="https://github.com/user-attachments/assets/bc401d13-9d04-42d7-9e3e-5053f2926f0d" />
+<img width="317" height="386" alt="image" src="https://github.com/user-attachments/assets/bc401d13-9d04-42d7-9e3e-5053f2926f0d" /> 
+<img width="569" height="322" alt="image" src="https://github.com/user-attachments/assets/06d0ee7d-a2eb-428d-bfd8-d71d0487b26c" />
+
 
 Please note that the package from Jenkins is an archived P2 update site, so after downloading the zip file in order to install you will have to _Help -> Install New Software... -> Add -> Archive_ and point to the downloaded file.
 
